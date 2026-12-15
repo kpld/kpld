@@ -20,6 +20,7 @@ These mirror real work: for a private-cloud video communication product I archit
 **Desktop tools (C++ / Qt / MFC)**
 
 - [HexEditor](https://github.com/kpld/HexEditor) — an HxD-style hex editor built for very large files: memory-mapped I/O opens multi-GB files instantly, and a piece-table editing model keeps memory use flat regardless of file size. One codebase on Windows, Linux and macOS, with an 8-platform CI matrix. The work produced bug fixes that were merged upstream into the SOUI UI framework it builds on.
+- [CodeEditor2](https://github.com/kpld/CodeEditor2) — a C++ text editor (SOUI + Scintilla) with tree-sitter syntax highlighting for 322 languages, grammar libraries runtime-loaded per language; successor to [CodeEditor](https://github.com/kpld/CodeEditor), which used Scintilla lexers.
 - [QSSEditor](https://github.com/kpld/QSSEditor) — a Qt stylesheet (QSS) editor with live preview, hand-ported from a PyQt original to C++/Qt.
 - [QGroundControl custom overlay](https://github.com/kpld/qgroundcontrol-custom-overlay) — QGroundControl built from source (Qt 6.12.0, MSVC 2022), customized through upstream's `custom/` mechanism, and verified against PX4 SITL with a five-waypoint autonomous mission and auto-landing.
 - Production Qt software for managing wireless mesh-network (ad-hoc) devices — sole designer/developer, cross-platform, multi-language UI, used by non-developer operators (company-internal, not public).
