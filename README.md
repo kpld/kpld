@@ -1,29 +1,40 @@
-# Li Bo — C/C++ Desktop & Streaming Software Engineer
+# Li Bo — Streaming, Android TV & C/C++ Software Engineer
 
-20 years of commercial software development in C/C++, Qt and MFC — desktop applications, audio/video communication, and embedded Linux devices. Based in Beijing, working with clients worldwide.
+20 years of commercial software development — C/C++ at the core, plus Android native (NDK/JNI, Kotlin), Qt/MFC desktop applications, audio/video communication, and embedded Linux / set-top box platforms. Based in Beijing, working with clients worldwide.
 
 ## What I build
 
+**Streaming players & diagnostics (FFmpeg / ijkplayer / Media3 / Flutter)**
+
+- [Private Protocol Player Demo](https://github.com/kpld/private-protocol-player-demo) — adds a fictional private protocol (KDSP: TCP + custom frame header + raw H.264) to ijkplayer/FFmpeg as a custom URLProtocol, with a Python test-stream server (weak-network simulation included) and an Android demo app, verified on real hardware.
+- [KDSP for AndroidX Media3](https://github.com/kpld/kdsp-media3-demo) — the same private protocol implemented on Media3/ExoPlayer with a custom `DataSource` and `Extractor`, decoding via system MediaCodec. One protocol, two player stacks.
+- [StreamProbe](https://github.com/kpld/flutter-stream-probe) — a Flutter streaming player and diagnostics tool for Android phones and Android TV. The UI is Flutter; playback runs on a hand-written Kotlin Media3 layer bridged via Platform Channels — no player plugin. RTSP/HLS/DASH/MP4 playback with a live diagnostics HUD (first-frame latency, codec, bitrate, dropped frames, rebuffering), M3U import, auto-reconnect, and full D-pad remote navigation. Verified on an HK1 BOX set-top box (S905X3, Android 9) and an Android phone; release APKs for armeabi-v7a / arm64-v8a / x86_64.
+
+These mirror real work: for a private-cloud video communication product I architected the server services and led the PC and mobile clients end to end — protocol adaptation, multi-protocol streaming, audio/video capture and encode/decode, echo cancellation, NAT traversal, RTP/RTSP/RTMP alongside WebRTC — and customized ijkplayer with proprietary-protocol support.
+
+**Android TV / set-top box & device tools (Kotlin / Android Enterprise)**
+
+- [BoxAdbTool](https://github.com/kpld/BoxAdbTool) — a developer-focused ADB debugging assistant for Android TV / set-top boxes: LAN ADB connection, live logcat with filtering, preset shell diagnostics (storage, memory, network, device info), APK install/uninstall and app management. Verified against an HK1 BOX (S905X3, Android 9).
+- [KioskDemo](https://github.com/kpld/KioskDemo) — an Android Enterprise device-owner / kiosk lockdown demo in Kotlin: lock task mode, PIN exit, user-restriction toggles, boot auto-start. Verified in screen-pinning mode on Android 15; full device-owner provisioning is documented for a spare/factory-reset device.
+
 **Desktop tools (C++ / Qt / MFC)**
-- [HexEditor](https://github.com/kpld/HexEditor) — an HxD-style hex editor built for very large files: memory-mapped I/O opens multi-GB files instantly, and a piece-table editing model keeps memory use flat regardless of file size. One codebase on Windows, Linux and macOS, with an 8-platform CI matrix. The work produced 8 bug fixes that were merged upstream into the SOUI UI framework it builds on.
-- Production Qt software for managing wireless mesh-network devices — sole designer/developer, cross-platform, multi-language UI, used by non-developer operators.
 
-**Streaming media (FFmpeg / ijkplayer)**
-- [Private Protocol Player Demo](https://github.com/kpld/private-protocol-player-demo) — adds a fictional private protocol (KDSP: TCP + custom frame header + raw H.264) to ijkplayer/FFmpeg, with a Python test-stream server and an Android demo app. It mirrors real work: for a private-cloud video communication product I led the PC and mobile clients end to end — protocol adaptation, multi-protocol streaming, audio/video capture and encode/decode, echo cancellation, NAT traversal, RTP/RTSP/RTMP alongside WebRTC — and customized ijkplayer with proprietary-protocol support.
-
-**Drone ground stations (QGroundControl / Qt / QML)**
-- [QGroundControl custom overlay](https://github.com/kpld/qgroundcontrol-custom-overlay) — QGroundControl master built from source (Qt 6.12.0, MSVC 2022), customized through upstream's `custom/` mechanism into "Kpld-QGroundControl", and verified against PX4 SITL: guided flight plus a five-waypoint autonomous mission (~3,042 m) completed with auto-landing.
+- [HexEditor](https://github.com/kpld/HexEditor) — an HxD-style hex editor built for very large files: memory-mapped I/O opens multi-GB files instantly, and a piece-table editing model keeps memory use flat regardless of file size. One codebase on Windows, Linux and macOS, with an 8-platform CI matrix. The work produced bug fixes that were merged upstream into the SOUI UI framework it builds on.
+- [QSSEditor](https://github.com/kpld/QSSEditor) — a Qt stylesheet (QSS) editor with live preview, hand-ported from a PyQt original to C++/Qt.
+- [QGroundControl custom overlay](https://github.com/kpld/qgroundcontrol-custom-overlay) — QGroundControl built from source (Qt 6.12.0, MSVC 2022), customized through upstream's `custom/` mechanism, and verified against PX4 SITL with a five-waypoint autonomous mission and auto-landing.
+- Production Qt software for managing wireless mesh-network (ad-hoc) devices — sole designer/developer, cross-platform, multi-language UI, used by non-developer operators (company-internal, not public).
 
 ## Background in brief
 
-- **2023–present** — Qt software engineer: mesh-network (ad-hoc) management software and internal tools
+- **2026–present** — Freelance software engineer: streaming players, Android TV / native Android, and C++/Qt desktop work for clients worldwide
+- **2023–2026** — Qt software engineer: mesh-network (ad-hoc) management software and internal tools
 - **2018–2023** — Senior engineer, private-cloud video communication: server service architecture, PC client lead, then mobile port lead
-- **2010–2018** — Client department manager, Android set-top boxes & TVOS: NDK/Java players, streaming download proxy, Android framework and OS customization, Linux kernel configure/compile/trim
+- **2010–2018** — Client department manager, Android set-top boxes & TVOS: NDK/Java players, streaming download proxy, Android framework and OS customization, Linux kernel configure/compile/trim, GStreamer pipeline work
 - **Earlier** — SCADA client software for oil & gas pipeline monitoring (Windows/Linux); CAD software for computer-controlled cutting machines; embedded platform work on AT91RM9200 (ARM9)
 
 ## Core skills
 
-C/C++ · Qt / QML · MFC · FFmpeg internals · ijkplayer · RTSP / RTP / RTCP · Android NDK · CMake · GitHub Actions CI · Linux user-space
+C/C++ · FFmpeg internals · ijkplayer · AndroidX Media3 / ExoPlayer · RTSP / RTP / RTCP · HLS / DASH · Android NDK / JNI · Kotlin · Flutter / Dart · Android TV · Qt / QML · MFC · CMake · GitHub Actions CI · Linux user-space
 
 ## Work with me
 
