@@ -40,4 +40,4 @@ C/C++ · FFmpeg internals · ijkplayer · AndroidX Media3 / ExoPlayer · RTSP / 
 
 ## Work with me
 
-Available for freelance projects — [Upwork profile](https://www.upwork.com/freelancers/~0176a0ae7100731865)
+Available for freelance projects — [Upwork profile](https://www.upwork.com/freelancers/~0176a0ae7100731865) · Writing on streaming-player engineering at [kpld.github.io](https://kpld.github.io/)
