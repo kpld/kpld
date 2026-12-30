@@ -1,4 +1,4 @@
-# Li Bo — Streaming, Android TV & C/C++ Software Engineer
+# Li Bo — Streaming, Android TV & C/C++/Rust Software Engineer
 
 20 years of commercial software development — C/C++ at the core, plus Android native (NDK/JNI, Kotlin), Qt/Rust desktop applications, audio/video communication, and embedded Linux / set-top box platforms. Based in Beijing, working with clients worldwide.
 
