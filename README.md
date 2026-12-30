@@ -18,7 +18,7 @@ These mirror real work: for a private-cloud video communication product I archit
 - [BoxAdbTool](https://github.com/kpld/BoxAdbTool) — a developer-focused ADB debugging assistant for Android TV / set-top boxes: LAN ADB connection, live logcat with filtering, preset shell diagnostics (storage, memory, network, device info), APK install/uninstall and app management. Verified against an HK1 BOX (S905X3, Android 9).
 - [KioskDemo](https://github.com/kpld/KioskDemo) — an Android Enterprise device-owner / kiosk lockdown demo in Kotlin: lock task mode, PIN exit, user-restriction toggles, boot auto-start. Verified in screen-pinning mode on Android 15; full device-owner provisioning is documented for a spare/factory-reset device.
 
-**Desktop tools (C++ / Qt / MFC / Rust)**
+**Desktop tools (C++ / Qt / Rust / MFC)**
 
 - [HexEditor](https://github.com/kpld/HexEditor) — an HxD-style hex editor built for very large files: memory-mapped I/O opens multi-GB files instantly, and a piece-table editing model keeps memory use flat regardless of file size. One codebase on Windows, Linux and macOS, with an 8-platform CI matrix. The work produced bug fixes that were merged upstream into the SOUI UI framework it builds on.
 - [CodeEditor2](https://github.com/kpld/CodeEditor2) — a C++ text editor (SOUI + Scintilla) with tree-sitter syntax highlighting for 322 languages, grammar libraries runtime-loaded per language (the full grammar set is ~259 MB — coverage has a size cost).
