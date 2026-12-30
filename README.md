@@ -1,6 +1,6 @@
 # Li Bo — Streaming, Android TV & C/C++ Software Engineer
 
-20 years of commercial software development — C/C++ at the core, plus Android native (NDK/JNI, Kotlin), Qt/MFC desktop applications, audio/video communication, and embedded Linux / set-top box platforms. Based in Beijing, working with clients worldwide.
+20 years of commercial software development — C/C++ at the core, plus Android native (NDK/JNI, Kotlin), Qt/Rust desktop applications, audio/video communication, and embedded Linux / set-top box platforms. Based in Beijing, working with clients worldwide.
 
 ## What I build
 
@@ -31,7 +31,7 @@ These mirror real work: for a private-cloud video communication product I archit
 
 ## Background in brief
 
-- **2026–present** — Freelance software engineer: streaming players, Android TV / native Android, and C++/Qt desktop work for clients worldwide
+- **2026–present** — Freelance software engineer: streaming players, Android TV / native Android, and C++/Qt/Rust desktop work for clients worldwide
 - **2023–2026** — Qt software engineer: mesh-network (ad-hoc) management software and internal tools
 - **2018–2023** — Senior engineer, private-cloud video communication: server service architecture, PC client lead, then mobile port lead
 - **2010–2018** — Client department manager, Android set-top boxes & TVOS: NDK/Java players, streaming download proxy, Android framework and OS customization, Linux kernel configure/compile/trim, GStreamer pipeline work
@@ -39,7 +39,7 @@ These mirror real work: for a private-cloud video communication product I archit
 
 ## Core skills
 
-C/C++ · FFmpeg internals · ijkplayer · AndroidX Media3 / ExoPlayer · RTSP / RTP / RTCP · HLS / DASH · Android NDK / JNI · Kotlin · Flutter / Dart · Android TV · Qt / QML · MFC · CMake · GitHub Actions CI · Linux user-space
+C/C++ · FFmpeg internals · ijkplayer · AndroidX Media3 / ExoPlayer · RTSP / RTP / RTCP · HLS / DASH · Android NDK / JNI · Kotlin · Flutter / Dart · Android TV · Qt / QML · Rust · CMake · GitHub Actions CI · Linux user-space · MFC
 
 ## Work with me
 
