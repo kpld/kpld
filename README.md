@@ -39,7 +39,7 @@ These mirror real work: for a private-cloud video communication product I archit
 
 ## Core skills
 
-C/C++ · FFmpeg internals · ijkplayer · AndroidX Media3 / ExoPlayer · RTSP / RTP / RTCP · HLS / DASH · Android NDK / JNI · Kotlin · Flutter / Dart · Android TV · Qt / QML · Rust · CMake · GitHub Actions CI · Linux user-space · MFC
+C/C++ · FFmpeg internals · ijkplayer · AndroidX Media3 / ExoPlayer · RTSP / RTP / RTCP · HLS / DASH · Android NDK / JNI · Kotlin · Flutter / Dart · Android TV · Qt / QML · Rust · CMake · GitHub Actions CI · Linux user-space · MFC · Free Pascal / Delphi
 
 ## Work with me
 
